@@ -37,7 +37,7 @@ export default function RecentFiles({
     handleDelete
 }) {
     const [error, setError] = useState(null);
-    const API_URL = process.env.PY_BACKEND_URL || 'https://document-verify-backend.onrender.com';
+    const API_URL = process.env.PY_BACKEND_URL || 'https://document-verify-backend-jc9l.onrender.com';
 
     return (
         <div>
@@ -60,7 +60,7 @@ export default function RecentFiles({
                         className = "bg-white rounded-xl overflow-hidden shadow-sm border border-gray-200 hover:shadow-lg transition-shadow duration-300 group" >
                         <div className = "relative w-full h-40" >
                         <Image src = {
-                            `https://document-verify-backend.onrender.com/thumb_text?text=${encodeURIComponent(rec.result_json?.title || 'Doc')}`
+                            `https://document-verify-backend-jc9l.onrender.com/thumb_text?text=${encodeURIComponent(rec.result_json?.title || 'Doc')}`
                         }
                         alt = {
                             rec.result_json?.title || 'Document'
@@ -97,7 +97,7 @@ export default function RecentFiles({
                                 onClick = {
                                     () => {
                                         if (rec.original_name) {
-                                            window.location.href = `https://document-verify-backend.onrender.com/download/${encodeURIComponent(rec.original_name)}`;
+                                            window.location.href = `https://document-verify-backend-jc9l.onrender.com/download/${encodeURIComponent(rec.original_name)}`;
                                         } else {
                                             alert('Original file name not available.');
                                         }

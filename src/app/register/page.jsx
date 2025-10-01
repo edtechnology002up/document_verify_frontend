@@ -26,7 +26,7 @@ const handleSubmit = async (e) => {
   }
 
   try {
-    const res = await fetch(`https://document-verify-backend.onrender.com/api/insert_employee`, {
+    const res = await fetch(`https://document-verify-backend-jc9l.onrender.com/api/insert_employee`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
